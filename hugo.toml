@@ -1,0 +1,8 @@
+baseURL="https://ion-ai-guide.pages.dev/"
+title="Ion Ai Guide — Semiconductors and Chips"
+languageCode="en-us"
+[params]
+description="Ai chips, gpus, processors and computing hardware — independent guides, comparisons and tools."
+accent="#c6ff00"
+[markup.goldmark.renderer]
+unsafe=true
