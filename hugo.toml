@@ -1,4 +1,4 @@
-baseURL="https://ion-ai-guide.pages.dev/"
+baseURL="https://ion-ai-guide.netlify.app/"
 title="Ion Ai Guide — Semiconductors and Chips"
 languageCode="en-us"
 [params]
